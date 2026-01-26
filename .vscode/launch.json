@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:caddyq}",
+            "name": "Debug caddyq",
+            "program": "${workspaceFolder:caddyq}/.build/debug/caddyq",
+            "preLaunchTask": "swift: Build Debug caddyq"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:caddyq}",
+            "name": "Release caddyq",
+            "program": "${workspaceFolder:caddyq}/.build/release/caddyq",
+            "preLaunchTask": "swift: Build Release caddyq"
+        }
+    ]
+}
